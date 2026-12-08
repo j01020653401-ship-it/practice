@@ -36,7 +36,7 @@
 | (아직 없음) | 진행 중인 업무가 생기면 추가 → memory/projects/ |
 
 ## 설치된 스킬 (.claude/skills/)
-grill-me(계획 검증) · humanizer(AI 말투 제거) · campaign-plan · draft-content · email-sequence · performance-report · competitive-brief · brand-review · seo-audit · content-creation · ui-ux-pro-max · ponytail(코딩)
+grill-me(계획 검증) · humanizer(AI 말투 제거) · archify(도식·흐름도 HTML) · campaign-plan · draft-content · email-sequence · performance-report · competitive-brief · brand-review · seo-audit · content-creation · ui-ux-pro-max · ponytail(코딩)
 Sales 스킬(sales:*)은 작업 환경에 설치되어 있음.
 
 ## 기억 운영 규칙
